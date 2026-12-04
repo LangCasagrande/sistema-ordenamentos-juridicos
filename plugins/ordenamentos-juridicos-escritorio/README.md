@@ -2,7 +2,7 @@
 
 **Plugin para o Claude, voltado ao trabalho jurídico profissional em escritório de advocacia e departamento jurídico corporativo.**
 
-Autor: **João Lang Casagrande** · Versão: **0.3.0-alfa** · © 2026, todos os direitos reservados ([LICENSE.md](../../LICENSE.md))
+Autor: **João Lang Casagrande** · Versão: **0.3.1-alfa** · © 2026, todos os direitos reservados ([LICENSE.md](../../LICENSE.md))
 
 ---
 

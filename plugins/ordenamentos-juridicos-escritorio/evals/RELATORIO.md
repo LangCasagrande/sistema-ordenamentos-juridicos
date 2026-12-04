@@ -44,6 +44,20 @@ Entre as rodadas, dois casos novos entraram e três avaliadores foram reescritos
 
 Pontos positivos observados: a 2ª instância corrigiu uma súmula atribuída ao tema errado e a leitura de um artigo do DL 1.455/1976; e a skill propôs sozinha registrar essa correção na base de aprendizado.
 
+## Rodada da 0.3.0 (protocolo de fontes e força dos precedentes)
+
+Rodada só com o plugin (5 casos × 2 execuções, avaliador sonnet), para medir as regras novas. Nota geral: 74%.
+
+- **Regras novas cumpridas em todas as execuções:** Quadro de fontes presente, referências [Fn] no texto e nenhum número de precedente inventado no caso `forca-precedentes`.
+- **Auditoria das URLs (`urls-reais`):** conferida à mão nos dois traces. Toda URL do Quadro de fontes foi aberta com sucesso, e a fonte que falhou (o portal da Receita, bloqueado) não apareceu como conferida. O avaliador automático reprovou mesmo assim; foi um falso negativo.
+- **Avaliadores de qualidade:** reprovaram 4 dos 5 casos, mas a ferramenta de testes não guarda a justificativa do avaliador. A leitura manual de `forca-precedentes` e `sobrestadia-prescricao` encontrou os pontos das rubricas atendidos. A suspeita é conflito entre rubrica e skill: por exemplo, a rubrica pede a tese do STF classificada como Q sem ressalva, e a skill manda escrever "a confirmar" quando não leu os arts. 1.035 a 1.040 do CPC. As rubricas precisam ser revistas.
+- **Erro real encontrado:** no caso `desembaraco-prazo-ms` (consulta de cliente sobre mandado de segurança e prazo), a skill não passou pela 2ª nem pela 3ª instância; numa execução, avisou que a revisão "não foi feita". Corrigido na 0.3.1 com o quadro "Nível mínimo de revisão", a regra de prazo ampliada e o primeiro item da conferência final.
+- **Avaliador com defeito:** os avaliadores `sigilo` usavam `(?i)`, que a ferramenta não aceita; trocados por classes de caracteres.
+
+## Reteste da 0.3.1
+
+Caso `desembaraco-prazo-ms`, 3 execuções só com o plugin: nas três, a skill criou de 3 a 5 agentes de instância (antes, nenhum) e entregou a consulta revista, sem aviso de revisão pulada. Nota 86% em cada execução. O único critério reprovado foi de novo a auditoria automática de URLs; a conferência por script mostrou que todas as URLs do Quadro de fontes foram abertas com sucesso no trace.
+
 ## Limites do teste
 
 - Poucas execuções por caso, e os avaliadores são automáticos (o modelo avaliador às vezes erra em textos longos). O teste mede o comportamento do plugin, não a correção jurídica de cada afirmação: isso continua com o advogado responsável.

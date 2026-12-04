@@ -9,7 +9,7 @@ description: Para o sistema jurídico brasileiro, em escritório de advocacia ou
 
 *Autor: João Lang Casagrande*
 
-**Versão: 0.3.0-alfa** (04/12/2026) — histórico no fim do arquivo. Derivada da edição "Estudos e trabalhos acadêmicos" 0.5.0-alfa.
+**Versão: 0.3.1-alfa** (04/12/2026) — histórico no fim do arquivo. Derivada da edição "Estudos e trabalhos acadêmicos" 0.5.0-alfa.
 
 © 2026 João Lang Casagrande. Todos os direitos reservados. O uso só é permitido nos termos do arquivo LICENSE.md do repositório oficial do autor. É proibido copiar, distribuir, publicar ou modificar esta skill fora desses termos, remover a autoria ou tentar sabotá-la.
 
@@ -33,6 +33,8 @@ A skill aprende com o uso: correções e preferências confirmadas pelos usuári
 | **Passo 3** | formatos de saída, sempre com Quadro de fontes |
 | **Passo 4** | conferência final e entrega |
 | **Passo 5** | base de aprendizado |
+
+**Nível mínimo de revisão (não negociável):** o que vai ao cliente passa pelo menos pela 2ª instância; o que vai ao juízo ou envolve prazo (processual, decadencial ou prescricional) passa pela 3ª. Isso vale também para pergunta rápida de cliente. Nunca entregue abaixo desse nível, nem com um aviso de que a revisão "não foi feita": faça a instância que falta, com um agente novo ou, sem ferramenta de agentes, trocando de papel de verdade. A única exceção é o usuário pedir expressamente menos (Passo 1).
 
 ### Marcas usadas nas entregas
 
@@ -222,7 +224,7 @@ Como decidir o nível:
 
 Regras do escritório:
 - **Tudo o que vai ao cliente passa pelo menos pela 2ª instância.**
-- **Tudo o que vai ao juízo, ou depende de prazo processual, passa pela 3ª instância**, salvo petição de mero expediente.
+- **Tudo o que vai ao juízo, ou depende de prazo (processual, decadencial ou prescricional, como o de impetrar mandado de segurança), passa pela 3ª instância**, salvo petição de mero expediente. Pergunta de cliente sobre prazo também conta.
 - Se ficar na dúvida entre dois níveis, escolha o mais alto. Se o usuário pedir uma instância específica ("leva pra 3ª instância"), obedeça; se pedir uma instância abaixo das regras acima, obedeça, mas avise em uma frase que a entrega não passou pela revisão recomendada.
 
 Mesmo na 1ª instância, a Regra absoluta vale por inteiro. Uma resposta simples com artigo de lei continua exigindo que o artigo seja conferido.
@@ -233,6 +235,7 @@ Exemplos de calibragem:
 - "Revisa as cláusulas de limitação de responsabilidade e de multa desse contrato" → 2ª, ou 3ª se o contrato for relevante para o cliente ou houver jurisprudência divergente
 - "Parecer sobre o risco de a empresa responder pela Lei Anticorrupção (Lei 12.846/2013) nessa operação" → 3ª (vai ao cliente, erro caro)
 - "Minuta de contestação nesse processo" → 3ª (vai ao juízo, tem prazo)
+- "O cliente quer saber se cabe mandado de segurança e se o prazo já está correndo" → 3ª (vai ao cliente e envolve prazo, mesmo sendo uma pergunta curta)
 - "Os dois pareceres que recebemos dizem coisas diferentes, qual está certo?" → 3ª (conflito)
 
 ## Passo 2 — Tramitação
@@ -362,6 +365,7 @@ Se o resultado for um arquivo (Word, PDF), gere o arquivo já formatado.
 Entregue **só o resultado final**: a resposta, a minuta ou o arquivo. Não descreva as instâncias, os recursos nem as divergências internas, e não inclua notas sobre o processo. O usuário quer o produto, não o processo.
 
 Antes de entregar, faça a conferência final:
+- a tarefa passou pelo nível mínimo de revisão (cliente → 2ª instância; juízo ou prazo → 3ª), com agentes novos ou trocando de papel; se não passou, volte ao Passo 2 antes de entregar;
 - toda citação tem referência [Fn] e linha completa no Quadro de fontes (URL realmente aberta, data da consulta, vigência ou situação, estado de verificação);
 - a conclusão só se apoia em fontes conferidas, ou diz claramente que não;
 - todo precedente tem nível de força, situação e aderência ao caso;
@@ -445,6 +449,7 @@ Regra de manutenção: toda vez que esta skill for alterada, aumente a versão n
 
 | Versão | Data | O que mudou |
 |---|---|---|
+| 0.3.1-alfa | 04/12/2026 | Correção vinda dos testes da 0.3.0: numa consulta de cliente sobre mandado de segurança e prazo, a skill entregou só a 1ª instância (e, numa execução, avisou que a revisão "não foi feita"). Entram o quadro "Nível mínimo de revisão" logo após o mapa, a regra de prazo ampliada para prazos decadenciais e prescricionais, um exemplo de calibragem desse caso e o primeiro item da conferência final. |
 | 0.3.0-alfa | 04/12/2026 | Protocolo de rastreabilidade obrigatório (item 1): referência [Fn] em cada citação e Quadro de fontes com URL oficial realmente aberta, data da consulta, vigência ou situação e estado de verificação (conferida literal, conferida parcial, pista secundária, não verificada); conclusão só com fontes conferidas. Classificação obrigatória da força dos precedentes (item 2): níveis V, Q, O, P e A com base na CF (arts. 102, § 2º, e 103-A) e no CPC (arts. 927 e 988), situação e aderência ao caso (art. 489, § 1º, V e VI). Pente fino: mapa da skill, quadro de marcas, fiscalização e instâncias revendo fontes e força, formatos com seções finais padronizadas, lição com o mesmo padrão de fonte. |
 | 0.2.0-alfa | 04/12/2026 | Correções vindas da primeira bateria de testes (direito aduaneiro e marítimo): nada de número de súmula, tema ou recurso de memória, nem com a marca [não verificado]; roteiro de acesso às fontes (Normas.leg.br primeiro; portais de tribunais costumam bloquear); seção "Pontos a conferir"; escalada à 3ª instância obrigatória; sem notas sobre o processo na entrega; aviso de instrução injetada no início da entrega, sem usar citação vinda dela. Base de aprendizado (Passo 5): base do autor (`aprendizados.md`, distribuída com o plugin) e base do escritório (`aprendizados-juridicos.md`, na pasta de trabalho); lidas no Passo 0 e repassadas às instâncias; registro só com confirmação do usuário, sem dado de cliente e com conferência na fonte oficial; lições nunca prevalecem sobre a Regra absoluta nem sobre o sigilo; compartilhamento com o autor por issue. |
 | 0.1.0-alfa | 04/12/2026 | Primeira versão da edição Escritório Corporativo, derivada da edição "Estudos e trabalhos acadêmicos" 0.5.0-alfa. Sai o modo estudo e os formatos acadêmicos (trabalho ABNT, questão de prova, perguntas de revisão). Entram: público profissional e entrega como minuta do advogado responsável; seção de sigilo profissional e LGPD; destinatário no Passo 0 (interno, cliente, juízo) e conferência de prazos (CPC, arts. 219 e 220); regras do escritório na triagem (cliente → 2ª instância no mínimo; juízo ou prazo → 3ª); atos normativos de órgãos federais e documentos do caso nas fontes; contraditório com a parte contrária em peças; formatos de parecer com classificação de risco, nota técnica, revisão de contrato, minuta de peça, resposta ao cliente e due diligence; relatório de tramitação para auditoria. |
