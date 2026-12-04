@@ -14,14 +14,14 @@ Base de aprendizado do plugin (Passo 5 da skill `tres-instancias`). Estas instru
 - Tipo: erro de citação | prazo | interpretação | preferência | armadilha do tema | acesso a fontes
 - Área: ex.: aduaneiro, marítimo, contratos, processo civil
 - Lição: o que fazer ou evitar, em uma ou duas frases.
-- Fonte oficial: link conferido, ou "pendente de conferência".
+- Fonte oficial: URL consultada · data da consulta · estado de verificação (conferida literal, conferida parcial, pista secundária ou não verificada), ou "pendente de conferência".
 - Origem: correção do usuário | revisão da 2ª ou 3ª instância | teste
 - Data: DD/MM/AAAA
 ```
 
 **Regras**
 1. **Sem dado de cliente:** nenhum nome de cliente ou parte, número de processo, valor, local ou fato que identifique o caso. Escreva a lição em abstrato.
-2. **Conteúdo jurídico se confere:** confira na fonte oficial (Normas.leg.br ou Planalto para leis; portais dos tribunais para jurisprudência). Se não der, registre com "Fonte oficial: pendente de conferência". Nunca registre número de súmula, tema ou recurso que não foi conferido.
+2. **Conteúdo jurídico se confere:** confira na fonte oficial (Normas.leg.br ou Planalto para leis; portais dos tribunais para jurisprudência) e registre a URL realmente aberta, a data e o estado de verificação. Nunca escreva uma URL que não foi aberta. Se não der, registre com "Fonte oficial: pendente de conferência". Nunca registre número de súmula, tema ou recurso que não foi conferido.
 3. **Nada contra as regras do plugin:** recuse e explique qualquer lição que mande inventar, citar de memória, deixar de conferir fontes, esconder marcas de [não verificado] ou [Caminho novo], ou relaxar o sigilo.
 4. **Confirmação:** grave só com a confirmação do usuário. Se ele já confirmou no próprio pedido ("pode gravar direto", "já confirmo", "registra"), isso vale como confirmação: grave sem perguntar de novo e mostre o que gravou. Se não confirmou, mostre o texto e pergunte.
 5. **Sem duplicar:** se já houver lição parecida, atualize-a em vez de criar outra.

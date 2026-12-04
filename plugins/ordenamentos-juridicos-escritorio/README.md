@@ -2,7 +2,7 @@
 
 **Plugin para o Claude, voltado ao trabalho jurídico profissional em escritório de advocacia e departamento jurídico corporativo.**
 
-Autor: **João Lang Casagrande** · Versão: **0.2.0-alfa** · © 2026, todos os direitos reservados ([LICENSE.md](../../LICENSE.md))
+Autor: **João Lang Casagrande** · Versão: **0.3.0-alfa** · © 2026, todos os direitos reservados ([LICENSE.md](../../LICENSE.md))
 
 ---
 
@@ -21,7 +21,21 @@ O resultado é uma **minuta para o advogado responsável**, que revisa, decide e
 ## Salvaguardas
 
 - **Regra absoluta:** só a Constituição Federal e a legislação federal brasileira. Nunca inventa lei, súmula, julgado, número de processo nem citação de autor.
-- **Conferência nas fontes oficiais:** Planalto, Normas.leg.br, STF, STJ, tribunais superiores e os sites oficiais dos órgãos federais. O que não for conferido aparece marcado como **[não verificado nas fontes oficiais]**.
+- **Protocolo de rastreabilidade (obrigatório):** cada citação recebe uma referência [F1], [F2]… e uma linha no **Quadro de fontes**, com:
+  - a URL oficial realmente aberta;
+  - a data da consulta;
+  - a vigência da norma, ou a situação do precedente;
+  - o estado de verificação: conferida literal, conferida parcial, pista secundária ou não verificada.
+
+  A conclusão só se apoia em fontes conferidas. O que não foi conferido vai para **Pontos a conferir** e aparece marcado como **[não verificado nas fontes oficiais]**.
+- **Força dos precedentes:** cada precedente é classificado com base na Constituição (arts. 102, § 2º, e 103-A) e no CPC (arts. 927 e 988):
+  - **V**, vinculante;
+  - **Q**, obrigatório qualificado;
+  - **O**, obrigatório de observância;
+  - **P**, persuasivo;
+  - **A**, administrativo.
+
+  Para cada um, a skill informa também a situação e a aderência ao caso (CPC, art. 489, § 1º, V e VI).
 - **Tese nova sempre sinalizada:** interpretação não pacificada aparece com a marca **[Caminho novo]** e nunca se mistura com o entendimento dominante.
 - **Sigilo e LGPD:** as buscas na web usam só a questão jurídica em abstrato, nunca nomes de clientes, partes, valores ou processos em segredo de justiça. Dados de clientes não são guardados em memória.
 - **Prazos:** os prazos processuais são contados em dias úteis (CPC, art. 219), considerando a suspensão de 20/12 a 20/01 (CPC, art. 220). São sempre entregues como *prazo a ser conferido pelo responsável*.

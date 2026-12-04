@@ -28,7 +28,7 @@ Toda a skill segue a **Regra absoluta**. Ela usa só a Constituição Federal e 
 | Edição | Para quem | Onde está |
 |---|---|---|
 | **Estudos e trabalhos acadêmicos** (0.5.0-alfa) | estudantes: trabalhos, provas, casos práticos, modo estudo | `sistema-ordenamentos-juridicos-alfa-estudos-trabalhos-academicos/` (skill) |
-| **Escritório Corporativo** (0.2.0-alfa) | escritórios e departamentos jurídicos: pareceres, contratos, peças, consultas | `plugins/ordenamentos-juridicos-escritorio/` (plugin) — veja o [README do plugin](plugins/ordenamentos-juridicos-escritorio/README.md) |
+| **Escritório Corporativo** (0.3.0-alfa) | escritórios e departamentos jurídicos: pareceres, contratos, peças, consultas | `plugins/ordenamentos-juridicos-escritorio/` (plugin) — veja o [README do plugin](plugins/ordenamentos-juridicos-escritorio/README.md) |
 
 Para instalar o plugin no Claude Code:
 

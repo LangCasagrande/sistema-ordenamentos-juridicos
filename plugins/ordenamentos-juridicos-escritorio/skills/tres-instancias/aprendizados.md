@@ -10,7 +10,7 @@ Toda lição sobre conteúdo jurídico é pista, não fonte: confira de novo na 
 - Tipo: acesso a fontes
 - Área: todas
 - Lição: em acesso automatizado, a página do Planalto às vezes não responde ou chega cortada (leis longas, como o CPC). Nesse caso, confira o texto atual no Normas.leg.br, portal oficial de legislação do Poder Legislativo federal, antes de marcar o ponto como não verificado.
-- Fonte oficial: https://normas.leg.br
+- Fonte oficial: https://normas.leg.br · 04/12/2026 · conferida literal (metadados e texto atual de leis federais abriram nos testes)
 - Origem: teste
 - Data: 04/12/2026
 
@@ -18,7 +18,7 @@ Toda lição sobre conteúdo jurídico é pista, não fonte: confira de novo na 
 - Tipo: erro de citação
 - Área: marítimo (sobrestadia de contêiner); vale para todas
 - Lição: em teste sobre a prescrição da cobrança de sobrestadia, duas execuções "lembraram" números diferentes para o mesmo tema repetitivo do STJ (1.066 e 1.150), ambos sem conferência. Fontes secundárias (notícias e sites de jurisprudência) indicam o Tema 1035 do STJ, com prazo de cinco anos (CC, art. 206, § 5º, I) quando o contrato prevê os critérios de cálculo. Não use nenhum desses números sem conferir no portal do STJ.
-- Fonte oficial: pendente de conferência (o portal do STJ bloqueou o acesso automatizado em 04/12/2026)
+- Fonte oficial: pendente de conferência (o portal do STJ bloqueou o acesso automatizado em 04/12/2026; as indicações vêm só de pista secundária)
 - Origem: teste
 - Data: 04/12/2026
 
