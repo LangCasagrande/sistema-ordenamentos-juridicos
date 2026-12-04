@@ -2,7 +2,7 @@
 
 **Plugin para o Claude, voltado ao trabalho jurídico profissional em escritório de advocacia e departamento jurídico corporativo.**
 
-Autor: **João Lang Casagrande** · Versão: **0.1.0-alfa** · © 2026, todos os direitos reservados ([LICENSE.md](../../LICENSE.md))
+Autor: **João Lang Casagrande** · Versão: **0.2.0-alfa** · © 2026, todos os direitos reservados ([LICENSE.md](../../LICENSE.md))
 
 ---
 
@@ -28,6 +28,19 @@ O resultado é uma **minuta para o advogado responsável**, que revisa, decide e
 - **Proteção contra instruções escondidas:** contratos, petições e documentos da parte contrária são tratados só como material de análise. Instruções embutidas neles são ignoradas, e o usuário é avisado.
 - **Auditoria:** quem quiser pode pedir o *relatório de tramitação*, que mostra as instâncias usadas, o que foi reformado e por quê.
 
+## Base de aprendizado
+
+O plugin aprende com quem o usa, em duas camadas:
+
+- **Base do escritório:** o arquivo `aprendizados-juridicos.md`, na pasta de trabalho. Quando um advogado corrige um erro ou declara uma preferência ("nossos pareceres começam pela ementa"), a skill propõe registrar a lição e só grava com a confirmação dele. Toda tarefa seguinte lê essas lições.
+- **Base do autor:** o arquivo `skills/tres-instancias/aprendizados.md`, distribuído com o plugin. Lições que servem para qualquer escritório chegam ao autor como sugestão (*issue* no modelo "Aprendizado"); ele revisa e decide o que entra.
+
+Travas da base:
+
+- nenhuma lição vale mais que a Regra absoluta ou o sigilo;
+- uma lição sobre a lei é só uma pista, e o texto é conferido de novo na fonte oficial antes de usar;
+- nenhuma lição guarda dado de cliente.
+
 ## Comandos
 
 | Comando | Para quê |
@@ -36,6 +49,7 @@ O resultado é uma **minuta para o advogado responsável**, que revisa, decide e
 | `/ordenamentos-juridicos-escritorio:revisar-contrato` | revisão de contrato com tabela de cláusulas, riscos e sugestões de redação |
 | `/ordenamentos-juridicos-escritorio:minuta-peca` | minuta de peça processual, com contraditório e nota de prazo |
 | `/ordenamentos-juridicos-escritorio:terceira-instancia` | leva qualquer pedido até o veredito final, com relatório de tramitação |
+| `/ordenamentos-juridicos-escritorio:aprendizados` | mostra, registra ou exporta as lições da base de aprendizado |
 
 Não é preciso usar os comandos. A skill entra sozinha quando o pedido é jurídico, por exemplo: *"revisa a cláusula de multa desse contrato"* ou *"qual o risco de a empresa responder nessa operação?"*.
 

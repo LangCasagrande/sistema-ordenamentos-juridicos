@@ -11,7 +11,7 @@
       "name": "ordenamentos-juridicos-escritorio",
       "source": "./plugins/ordenamentos-juridicos-escritorio",
       "description": "Edição Escritório Corporativo: pareceres, contratos, peças e consultas em até 3 instâncias independentes, só com lei federal brasileira conferida nas fontes oficiais.",
-      "version": "0.1.0-alfa",
+      "version": "0.2.0-alfa",
       "category": "legal"
     }
   ]
