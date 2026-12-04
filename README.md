@@ -23,6 +23,20 @@ Toda a skill segue a **Regra absoluta**. Ela usa só a Constituição Federal e 
 - **Claude (app ou site):** em Configurações → Skills, envie o arquivo `SKILL.md` que está na pasta `sistema-ordenamentos-juridicos-alfa-estudos-trabalhos-academicos/`.
 - **Claude Code:** copie essa pasta para `~/.claude/skills/`. O nome da pasta deve continuar igual.
 
+## Edições
+
+| Edição | Para quem | Onde está |
+|---|---|---|
+| **Estudos e trabalhos acadêmicos** (0.5.0-alfa) | estudantes: trabalhos, provas, casos práticos, modo estudo | `sistema-ordenamentos-juridicos-alfa-estudos-trabalhos-academicos/` (skill) |
+| **Escritório Corporativo** (0.1.0-alfa) | escritórios e departamentos jurídicos: pareceres, contratos, peças, consultas | `plugins/ordenamentos-juridicos-escritorio/` (plugin) — veja o [README do plugin](plugins/ordenamentos-juridicos-escritorio/README.md) |
+
+Para instalar o plugin no Claude Code:
+
+```
+/plugin marketplace add LangCasagrande/sistema-ordenamentos-juridicos
+/plugin install ordenamentos-juridicos-escritorio@sistema-ordenamentos-juridicos
+```
+
 ## Como contribuir
 
 Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes de testar ou propor melhorias. Resumo:
