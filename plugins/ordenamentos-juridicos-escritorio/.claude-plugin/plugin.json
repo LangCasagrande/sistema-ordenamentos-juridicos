@@ -1,0 +1,12 @@
+{
+  "name": "ordenamentos-juridicos-escritorio",
+  "version": "0.3.1-alfa",
+  "description": "Sistema de Ordenamentos Jurídicos, edição Escritório Corporativo: pareceres, revisão de contratos, minutas de peças e consultas no direito brasileiro, em até 3 instâncias independentes, sem inventar lei, súmula ou julgado.",
+  "author": {
+    "name": "João Lang Casagrande"
+  },
+  "homepage": "https://github.com/LangCasagrande/sistema-ordenamentos-juridicos",
+  "repository": "https://github.com/LangCasagrande/sistema-ordenamentos-juridicos",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["direito", "juridico", "brasil", "parecer", "contratos", "escritorio", "advocacia"]
+}

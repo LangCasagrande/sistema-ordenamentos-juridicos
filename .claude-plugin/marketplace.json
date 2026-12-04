@@ -1,0 +1,18 @@
+{
+  "name": "sistema-ordenamentos-juridicos",
+  "owner": {
+    "name": "João Lang Casagrande"
+  },
+  "metadata": {
+    "description": "Plugins do Sistema de Ordenamentos Jurídicos, para o direito brasileiro."
+  },
+  "plugins": [
+    {
+      "name": "ordenamentos-juridicos-escritorio",
+      "source": "./plugins/ordenamentos-juridicos-escritorio",
+      "description": "Edição Escritório Corporativo: pareceres, contratos, peças e consultas em até 3 instâncias independentes, só com lei federal brasileira conferida nas fontes oficiais.",
+      "version": "0.3.1-alfa",
+      "category": "legal"
+    }
+  ]
+}
